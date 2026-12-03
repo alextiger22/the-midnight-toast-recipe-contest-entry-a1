@@ -1,6 +1,10 @@
 # The Midnight Toast Recipe Contest — Entry A1
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) [![Midnight Toast](https://img.shields.io/badge/contest-midnight%20toast-orange)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) [![Entry A1](https://img.shields.io/badge/entry-A1-green)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) — Bounty: https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226
+[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/alextiger22/the-midnight-toast-recipe-contest-entry-a1/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/alextiger22/the-midnight-toast-recipe-contest-entry-a1/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+
+Bounty: https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226
 
 Entry for [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) on make.fun — a $2 winner-take-all, AI-judged one-liner bounty.
 
